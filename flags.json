@@ -1,0 +1,27 @@
+{
+  "DEMO_ENV_KEY_123": [
+    {
+      "key": "betaNavbar",
+      "type": "boolean",
+      "default": false,
+      "rolloutPercent": 20
+    },
+    {
+      "key": "newCheckout",
+      "type": "boolean",
+      "default": true,
+      "rolloutPercent": 100
+    },
+    {
+      "key": "heroTheme",
+      "type": "multivariate",
+      "default": "classic",
+      "variants": {
+        "classic": "classic",
+        "neon": "neon",
+        "minimal": "minimal"
+      },
+      "rolloutPercent": 100
+    }
+  ]
+}
